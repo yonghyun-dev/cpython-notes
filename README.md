@@ -13,6 +13,13 @@ CPython의 실행 방식과 객체·메모리 관리, 스레드 실행 제약을
 - 코드 객체와 실행 프레임의 역할
 - `dis`로 간단한 함수의 바이트코드 관찰하기
 
+강의 구성:
+
+1. [실행 기초](01-python-interpreter/01-execution-basics.ipynb)
+2. [토큰과 AST](01-python-interpreter/02-tokens-and-ast.ipynb)
+3. 코드 객체와 바이트코드 — 예정
+4. 실행 프레임 — 예정
+
 확인 질문: “인터프리터 언어인 Python에도 컴파일 과정이 있는 이유는?”
 
 ### 2. [Reference Counting](02-reference-counting/)
