@@ -31,6 +31,13 @@ CPython의 실행 방식과 객체·메모리 관리, 스레드 실행 제약을
 - `del`로 이름을 지우는 것과 객체 해제의 차이
 - `sys.getrefcount()`로 관찰할 때 생기는 임시 참조
 
+강의 구성:
+
+1. [이름과 객체, 참조](02-reference-counting/01-names-objects-and-references.ipynb)
+2. 참조가 늘고 줄어드는 순간
+3. 마지막 참조와 객체 해제
+4. CPython 내부의 참조 소유권
+
 확인 질문: “같은 객체를 가리키는 이름 두 개 중 하나를 지우면 객체도 해제될까?”
 
 ### 3. [Garbage Collection](03-garbage-collection/)
