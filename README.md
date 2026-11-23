@@ -30,12 +30,20 @@
 3. [마지막 참조와 객체 해제](02-reference-counting/03-last-reference-and-deallocation.ipynb)
 4. [CPython 내부의 참조 소유권](02-reference-counting/04-reference-ownership.ipynb)
 
-### 3. [Garbage Collection](03-garbage-collection/)
+### 3. [순환 참조와 가비지 컬렉션](03-garbage-collection/)
 
 - 자기 자신을 참조하는 객체와 서로 참조하는 객체
-- 외부에서 도달할 수 없는 객체에도 참조가 남는 이유
-- 순환 참조 수집과 참조 카운팅의 역할 구분
-- `gc.collect()`와 `weakref`로 객체 수명 관찰하기
+- 참조 수와 도달 가능성, 순환 참조 수집의 원리
+- CPython 3.10의 세대별 GC와 자동·명시적 수집
+- 캐시·콜백이 객체를 유지하는 참조 경로
+- 약한 참조 매핑의 활용과 외부 자원 정리
+
+강의 구성:
+
+1. [순환 참조와 참조 카운팅의 한계](03-garbage-collection/01-reference-cycles.ipynb)
+2. [순환 참조 수집의 원리](03-garbage-collection/02-cycle-collection.ipynb)
+3. [세대별 GC와 수집 시점](03-garbage-collection/03-generational-gc.ipynb)
+4. [객체를 붙잡는 참조와 약한 참조](03-garbage-collection/04-retention-and-weak-references.ipynb)
 
 ### 4. [메모리 관리](04-memory-management/)
 
