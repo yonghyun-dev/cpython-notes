@@ -53,6 +53,13 @@
 - 객체 해제와 운영체제로의 메모리 반환 구분
 - `sys.getsizeof()`와 `tracemalloc`의 관찰 범위
 
+강의 구성:
+
+1. [객체 해제와 메모리 반환](04-memory-management/01-object-lifetime-and-memory.ipynb)
+2. [pymalloc과 메모리 재사용](04-memory-management/02-pymalloc-and-reuse.ipynb)
+3. [객체 크기 측정의 범위](04-memory-management/03-object-size-and-sharing.ipynb)
+4. [tracemalloc을 이용한 메모리 할당 추적](04-memory-management/04-tracemalloc.ipynb)
+
 ### 5. [GIL](05-gil/)
 
 - GIL의 역할과 객체·참조 카운트 보호의 관계
