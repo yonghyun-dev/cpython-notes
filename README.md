@@ -68,6 +68,10 @@
 - 스레드와 프로세스의 차이
 - GIL이 있어도 공유 데이터에 동기화가 필요한 이유
 
+강의 구성:
+
+1. [GIL과 스레드 실행](05-gil/01-gil-and-thread-execution.ipynb)
+
 ## 공식 참고 자료
 
 - [Python 실행 모델](https://docs.python.org/3/reference/executionmodel.html)
