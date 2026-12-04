@@ -71,6 +71,7 @@
 강의 구성:
 
 1. [GIL과 스레드 실행](05-gil/01-gil-and-thread-execution.ipynb)
+2. [CPU 작업과 I/O 대기](05-gil/02-cpu-work-and-io-waiting.ipynb)
 
 ## 공식 참고 자료
 
