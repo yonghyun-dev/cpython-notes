@@ -72,6 +72,7 @@
 
 1. [GIL과 스레드 실행](05-gil/01-gil-and-thread-execution.ipynb)
 2. [CPU 작업과 I/O 대기](05-gil/02-cpu-work-and-io-waiting.ipynb)
+3. [프로세스를 통한 병렬 실행](05-gil/03-process-parallelism.ipynb)
 
 ## 공식 참고 자료
 
